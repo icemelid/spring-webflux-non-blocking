@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Spring WebFlux – Non-Blocking Example
 
 A minimal Spring Boot application demonstrating non-blocking request processing with Spring WebFlux and Project Reactor.
@@ -47,3 +48,7 @@ This project starts with a minimal example of non-blocking programming and will 
 - Blocking vs. non-blocking operations
 
 The goal is to understand not only how reactive programming works, but also when it makes architectural sense.
+=======
+# spring-webflux-non-blocking
+Practical Spring Boot project exploring blocking vs. non-blocking architectures with Spring MVC and Spring WebFlux, reactive HTTP communication, R2DBC, and end-to-end non-blocking I/O.
+>>>>>>> 337e349a892fe3484612d591e3ee3d18f29e7976
